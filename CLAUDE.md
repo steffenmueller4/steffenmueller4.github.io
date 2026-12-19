@@ -19,7 +19,7 @@ Production builds run in GitHub Actions (`.github/workflows/github-pages.yml`) o
 
 This is a Jekyll site that consumes the `plainwhite` theme **as a gem** (see `Gemfile` and `theme: plainwhite` in `_config.yml`). The repo also contains `plainwhite.gemspec` because it was forked from the upstream theme — most of the heavy lifting (layouts, sass partials, assets) is provided by the installed gem, while files under `_layouts/`, `_includes/`, and `_sass/` in this repo **override** the gem's versions of the same filename. When investigating rendering, check the local override first; if absent, look in the installed `plainwhite` gem.
 
-Theme behavior (sidebar name, social links, search, dark mode, analytics, etc.) is configured under the `plainwhite:` key in `_config.yml`, not via separate files.
+Theme behavior (sidebar name, social links, search, dark mode, etc.) is configured under the `plainwhite:` key in `_config.yml`, not via separate files.
 
 ### Bibliography pipeline
 

@@ -1,11 +1,11 @@
----
----
+// Set by _layouts/default.html. Must be read here: document.currentScript is null inside callbacks.
+var searchJsonUrl = document.currentScript.dataset.searchJson;
 
 window.onload = function () {
     var sjs = SimpleJekyllSearch({
         searchInput: document.getElementById('searchbar'),
         resultsContainer: document.getElementById('search-results'),
-        json: '{{ "/search.json" | relative_url }}',
+        json: searchJsonUrl,
         searchResultTemplate: '<a href="{url}" target="_blank">{title}</a>',
         noResultsText: ''
     });

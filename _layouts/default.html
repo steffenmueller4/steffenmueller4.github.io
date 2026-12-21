@@ -168,7 +168,7 @@
 
   {% if site.plainwhite.search %}
   <script src="{{ "/assets/js/simple-jekyll-search.min.js" | relative_url }}"></script>
-  <script src="{{ "/assets/js/search.js" | relative_url }}"></script>
+  <script src="{{ "/assets/js/site-search.js" | relative_url }}" data-search-json="{{ "/search.json" | relative_url }}"></script>
   {% endif %}
 </body>
 
